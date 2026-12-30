@@ -1,0 +1,31 @@
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hlmando.bffhlmando.mapper.MemberMapper">
+
+    <select id="selectMemberProfile" useCache="false" flushCache="true" parameterType="java.lang.String"
+            resultType="com.hlmando.bffhlmando.dto.MemberDto$MemberProfileDto">
+        SELECT /* com.hlmando.bffhlmando.mapper.MemberMapper.selectMemberProfile */
+            MM.id,
+            MM.email,
+            MM.name,
+            MM.password,
+            MM.last_login AS lastLogin,
+            TM.name AS teamName,
+            SC.value as status
+        FROM member AS MM
+        LEFT OUTER JOIN member_member_role AS MMR
+            ON MM.id = MMR.member_id AND MMR.origin = "T"
+        LEFT OUTER JOIN team AS TM
+            ON MMR.team_id = TM.id
+        JOIN status_code as SC
+            ON SC.code_name = MM.admin_status AND SC.table_name = 'member' AND SC.column_name = 'admin_status'
+        WHERE MM.email = #{email}
+        Limit 1;
+    </select>
+
+    <update id="updateLastLogin" parameterType="hashmap">
+        UPDATE member /* com.hlmando.bffhlmando.mapper.MemberMapper.updateLastLogin */
+        SET last_login = #{last_login}
+        WHERE email = #{email};
+    </update>
+
+</mapper>

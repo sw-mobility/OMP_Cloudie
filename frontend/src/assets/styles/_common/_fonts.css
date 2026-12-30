@@ -1,0 +1,67 @@
+@font-face {
+    font-family: 'Roboto';
+    src: url('~@/assets/fonts/roboto-regular-webfont.woff') format('woff'),
+    url('~@/assets/fonts/roboto-regular-webfont.woff2') format('woff2'),
+    url('~@/assets/fonts/Roboto-Regular.ttf') format('ttf');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('~@/assets/fonts/Roboto-Bold.ttf') format('woff'),
+    url('~@/assets/fonts/Roboto-Bold.ttf') format('woff2'),
+    url('~@/assets/fonts/Roboto-Bold.ttf') format('ttf');
+    font-weight: 700;
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: 'NotoSansKR';
+    src: url('~@/assets/fonts/NotoSans-Regular.woff') format('woff'),
+    url('~@/assets/fonts/NotoSans-Regular.woff2') format('woff2'),
+    url('~@/assets/fonts/NotoSans-Regular.otf') format('opentype'),
+    url('~@/assets/fonts/NotoSansKR-Regular.ttf') format('ttf');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'NotoSansKR';
+    src: url('~@/assets/fonts/NotoSans-Bold.woff') format('woff'),
+    url('~@/assets/fonts/NotoSans-Bold.woff2') format('woff2'),
+    url('~@/assets/fonts/NotoSans-Bold.otf') format('opentype'),
+    url('~@/assets/fonts/NotoSansKR-Bold.ttf') format('ttf');
+    font-weight: 700;
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('~@/assets/fonts/Montserrat-Regular.woff') format('woff'),
+    url('~@/assets/fonts/Montserrat-Regular.woff2') format('woff2'),
+    url('~@/assets/fonts/Montserrat-Regular.ttf') format('ttf');
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('~@/assets/fonts/Montserrat-Medium.woff') format('woff'),
+    url('~@/assets/fonts/Montserrat-Medium.woff2') format('woff2'),
+    url('~@/assets/fonts/Montserrat-Medium.ttf') format('ttf');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('~@/assets/fonts/Montserrat-Bold.woff') format('woff'),
+    url('~@/assets/fonts/Montserrat-Bold.woff2') format('woff2'),
+    url('~@/assets/fonts/Montserrat-Bold.ttf') format('ttf');
+    font-weight: 700;
+    font-style: normal;
+}

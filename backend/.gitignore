@@ -1,0 +1,24 @@
+# Build
+bin/
+build/
+out/
+.gradle/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Logs
+/logs/
+*.log
+
+# Local / secret settings (절대 커밋하지 않습니다)
+.env
+*.pem
+application-local*.yml
+application-dev*.yml
+application-prod*.yml

@@ -1,0 +1,145 @@
+// base css
+@import "@/assets/styles/_common/_reset.css";
+@import "@/assets/styles/_common/_fonts.css";
+
+// variables
+@import "@/assets/styles/_common/_variables.scss";
+
+// common
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video,
+input,
+textarea,
+button {
+  font-family: "Roboto", "NotoSansKR", sans-serif;
+  font-size: $fontBasic;
+  font-weight: $regular;
+  color: $blockColor;
+  line-height: 18px;
+}
+button {
+  font-size: $fontBasic;
+  background-color: transparent;
+  &:disabled {
+    background-color: #f2f4f7;
+    border: 1px solid #d5dae3;
+    color: #b9bfcb;
+  }
+}
+input:focus {
+  outline: none;
+}
+#wrap {
+  width: 100%;
+  min-width: 1440px;
+}
+
+// input form
+.input_txt {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid $disable02Color;
+  border-radius: 10px 10px 10px 10px;
+  box-sizing: border-box;
+}
+// label
+input[type="checkbox"] {
+  display: none;
+}
+input[type="checkbox"] + label {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  position: relative;
+  background-image: url($baseURL + "login/checkbox_dis.png");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-position: center;
+  cursor: pointer;
+}
+input[type="checkbox"]:checked + label {
+  background-image: url($baseURL + "login/checkbox.png");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-position: center;
+}
